@@ -1,0 +1,9 @@
+streamlit
+openai-whisper
+pydub
+langchain
+ollama
+sounddevice
+numpy
+scipy
+python-dotenv
